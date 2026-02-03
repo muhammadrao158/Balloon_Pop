@@ -1,0 +1,28 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  background: linear-gradient(180deg, #0a4d4d 0%, #063333 100%);
+  color: #ffffff;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Prevent text selection on game elements */
+button,
+div {
+  -webkit-tap-highlight-color: transparent;
+}
